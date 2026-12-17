@@ -1,0 +1,218 @@
+body {
+  background: linear-gradient(to top right, #a37734, #ffdc7a, #d1a25a, #f1b81a);
+  background-size: cover;
+  background-attachment: fixed;
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+.element {
+  text-align: center;
+  color: rgb(255, 196, 119);
+  /* Градиент в фоне заголовка лучше не делать, если текст должен читаться */
+  background-color:  #e69c14 ;
+  background-size: cover ;
+  text-shadow: -2px 2px  #d68306 ;
+  padding: 20px 0;
+  margin: 0;
+}
+
+.s {
+  border: 3px double goldenrod;
+  width: 500px;
+  max-width: 90%; /* Адаптивность: не шире 90% на мобильных */
+  margin: 30px auto;
+  padding: 20px;
+  background-color:rgb(245, 225, 159);
+  border-radius: 10px;
+  text-shadow:  -1px 1px 4px #fffb03;
+  color: rgb(253, 152, 1);
+}
+
+p {
+  font-size: 1rem;
+  line-height: 1.5;
+}
+/* Кнопки-переключатели */
+.button {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  margin: 10px auto;
+  padding: 12px 16px;
+  background: goldenrod;
+  text-shadow:  -1px 1px  #b86f03;
+  color: aliceblue;
+  text-align: center;
+  cursor: pointer;
+  border: none;
+  border-radius: 6px;
+  font-weight: bold;
+}
+.ss{
+ display: inline-block;
+
+}
+.toggle {
+  display: none;
+}
+
+/* Скрытый контент */
+.content {
+  display: none;
+  margin: 20px auto;
+  width: 100%;
+  max-width: 800px;
+  padding: 0 10px;
+  text-align: center;
+}
+
+.ff{
+    text-shadow: -1px 1px #d68306;
+    background-color: #fdcc45;
+    border-radius: 10px;
+    height: 25%;
+    width: 30%;
+    align-items: center;
+    margin-left: auto;
+    margin-right: auto  ;
+    
+
+}
+.cc{
+    border: 3px double goldenrod;
+    border-radius: 10px;
+    background-color: rgb(245, 225, 159);
+    padding: 5%;
+    text-shadow:  -1px 1px  #fffb03;
+    color: rgb(253, 152, 1);
+}
+.uslg{
+
+      display: none;
+      border: 3px double goldenrod;  
+      background-color: rgb(255, 222, 113)  ;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 1%;
+      padding-bottom: 1%;
+      text-align: center;
+      width: 50%; 
+      height: auto;
+      border-radius: 10px;
+    }
+.zz{
+  text-align: center;
+}
+/* Показываем контент, когда чекбокс отмечен */
+#btn01:checked ~ #content01,
+#btn1:checked ~ #content1,
+#btn2:checked ~ #content2,
+#btn3:checked ~ #content3,
+
+#btn6:checked ~ #content6{
+  display: block;
+}
+
+#btn4:checked ~ #content4,
+#btn5:checked ~ #content5{
+display: block;
+}
+.Wq{
+    padding-top:2% ;
+    text-align: center;
+    color: white;
+}
+.We{
+  color: white;
+  padding-bottom: 2%;
+  margin-bottom: 3%;
+  text-align: center;
+}
+
+.qq{
+    text-align: center; 
+   
+}
+/* Галерея */
+.item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  min-width: 220px; /* Чтобы карточки не становились слишком узкими */
+  flex: 1 1 220px;  /* Растягиваем, но не меньше 220px */
+  
+}
+
+.img {
+  max-width: 100%;
+  height: auto;
+  align-items: center;
+  border-radius: 4px;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+}
+
+/* Блок контактов */
+.a {
+  width: 500px;
+  max-width: 90%;
+  margin: 40px auto;
+  padding: 20px;
+  background-color: rgb(245, 225, 159);
+  
+  border-radius: 10px;
+  box-sizing: border-box;
+  text-align: center;
+  
+}
+
+.z {
+  margin-top: 15px;
+  display: inline-block;
+  width: 140px;
+  height: 35px;
+  background-color: #ffdc7a;
+  border-radius: 10px;
+  line-height: 35px; /* Центрирует текст по вертикали */
+  /* Тёмный цвет текста для контраста */
+  text-decoration: none;
+  font-weight: bold;
+  color: goldenrod;
+}
+
+.umeu{
+      border: 3px double goldenrod;  
+      background-color: #f5e19f  ;
+      margin-left: auto;
+      margin-right: auto;
+      padding-top: 1%;
+      padding-bottom: 1%;
+      text-align: center;
+      width: 80%; 
+      height: auto;
+      border-radius: 10px;
+      text-shadow:  -2px 2px  #ffe603f3;
+      color: #cf7106;
+      display: none;
+}
+
+.otstup{
+        text-align: start;
+        padding-left: 2%;
+}
+
+.phone-link{
+  text-decoration: none;
+  color: goldenrod;
+}
+
+.zzz{
+     text-shadow:  -1px 1px  #fffb03;
+     color: rgb(253, 152, 1);
+}
+
+@media (max-width: 768px) {
+  .hero-title {
+    font-size: 1.2rem;
+  }
+}
