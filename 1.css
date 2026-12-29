@@ -2,7 +2,7 @@ body {
   background: linear-gradient(to top right, #a37734, #ffdc7a, #d1a25a, #f1b81a);
   background-size: cover;
   background-attachment: fixed;
-  margin: 0;
+  margin:0;
   font-family: Arial, sans-serif;
 }
 
@@ -18,11 +18,13 @@ body {
 }
 
 .s {
+  text-align: center;
+  align-items: center;
   border: 3px double goldenrod;
   width: 500px;
-  max-width: 90%; /* Адаптивность: не шире 90% на мобильных */
-  margin: 30px auto;
-  padding: 20px;
+  max-width: 85%;
+  margin: 17px ;
+  padding: 10px;
   background-color:rgb(245, 225, 159);
   border-radius: 10px;
   text-shadow:  -1px 1px 4px #fffb03;
@@ -71,11 +73,12 @@ p {
     text-shadow: -1px 1px #d68306;
     background-color: #fdcc45;
     border-radius: 10px;
-    height: 25%;
-    width: 30%;
+    height: 10%;
+    width: auto;
     align-items: center;
-    margin-left: auto;
-    margin-right: auto  ;
+    margin-left: 30%;
+    margin-right:30%  ;
+
     
 
 }
@@ -210,9 +213,18 @@ display: block;
      text-shadow:  -1px 1px  #fffb03;
      color: rgb(253, 152, 1);
 }
-
-@media (max-width: 768px) {
-  .hero-title {
+/*Для iPad или Android-планшет */
+@media screen and (min-width: 768px) and (max-width:1024px) {
+  body{
+    font-size: 1.4rem;
+  }
+}
+/*Для смартфонов*/
+@media screen and (min-width:350px) and (max-width:767px){
+  body{
     font-size: 1.2rem;
+  }
+  .s{
+    max-width: 330px;
   }
 }
