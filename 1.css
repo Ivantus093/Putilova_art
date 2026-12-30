@@ -80,8 +80,8 @@ p {
     width: auto;
     align-items: center;
     margin-left: 30%;
-    margin-right:30%  ;
-
+    margin-right: 30%;
+    
     
 
 }
@@ -94,7 +94,6 @@ p {
     color: rgb(253, 152, 1);
 }
 .uslg{
-
       display: none;
       border: 3px double goldenrod;  
       background-color: rgb(255, 222, 113)  ;
@@ -173,6 +172,7 @@ display: block;
 }
 
 .z {
+  white-space: nowrap;/*ЗАПРЕТ ПЕРЕНОСА СТРОКИ*/
   margin-top: 15px;
   display: inline-block;
   width: 140px;
@@ -184,9 +184,13 @@ display: block;
   text-decoration: none;
   font-weight: bold;
   color: goldenrod;
+  font-size: 1rem; 
+}
+.SSS{
+  max-width: 90%;
 }
 .SS{
-  min-width: 500;
+  min-width: 300px;
 }
 .umeu{
       border: 3px double goldenrod;  
@@ -229,7 +233,11 @@ display: block;
   body{
     font-size: 1.2rem;
   }
+  
   .s{
-    max-width: 330px;
+    min-width: 85%;
+  }
+  .uslg{
+    min-width: 90%;
   }
 }
