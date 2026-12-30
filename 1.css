@@ -185,7 +185,9 @@ display: block;
   font-weight: bold;
   color: goldenrod;
 }
-
+.SS{
+  min-width: 500;
+}
 .umeu{
       border: 3px double goldenrod;  
       background-color: #f5e19f  ;
